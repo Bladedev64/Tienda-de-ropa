@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elegancia Urbana — Moda para todos</title>
+  <meta name="description" content="Tienda de ropa online: hombres, mujeres, niños y niñas. Paga con Yape, tarjeta o efectivo.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <div class="barra-anuncio" id="barraAnuncio">
+    <span id="anuncioTexto">🚚 Envío gratis en compras desde S/99</span>
+  </div>
+
+  <header class="cabecera">
+    <div class="cabecera-interior">
+
+      <button class="hamburguesa" id="btnHamburguesa" aria-label="Abrir menú de categorías">
+        <span></span><span></span><span></span>
+      </button>
+
+      <a href="#" class="logo">Elegancia<span>Urbana</span></a>
+
+      <form class="busqueda" id="formBusqueda" role="search">
+        <svg class="icono-busqueda" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/>
+        </svg>
+        <input type="search" id="inputBusqueda" placeholder="Buscar camisas, jeans, vestidos..." autocomplete="off">
+        <button type="button" class="btn-limpiar" id="btnLimpiarBusqueda" aria-label="Limpiar búsqueda" hidden>✕</button>
+      </form>
+
+      <div class="acciones-cabecera">
+
+        <button class="btn-icono" id="btnUsuario" aria-label="Mi cuenta">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="12" cy="8" r="4"/>
+            <path d="M4 20c1.5-3.5 4.5-5 8-5s6.5 1.5 8 5"/>
+          </svg>
+        </button>
+        <button class="btn-icono" id="btnCarrito" aria-label="Abrir carrito">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M6 7h12l-1.2 11a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 7z"/>
+            <path d="M9 7V5a3 3 0 0 1 6 0v2"/>
+          </svg>
+          <span class="contador-carrito" id="contadorCarrito">0</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="sugerencias" id="sugerencias" hidden></div>
+  </header>
+
+  <div class="velo" id="veloMenu"></div>
+  <aside class="panel-menu" id="panelMenu" aria-label="Menú de categorías">
+    <div class="panel-menu-cabecera">
+      <span class="panel-menu-titulo">Explorar</span>
+      <button class="btn-cerrar" id="btnCerrarMenu" aria-label="Cerrar menú">✕</button>
+    </div>
+
+    <nav class="menu-categorias" id="menuCategorias"></nav>
+
+    <div class="panel-menu-pie">
+      <p>📞 +51 900 123 456</p>
+      <p>✉️ hola@eleganciaurbana.pe</p>
+    </div>
+  </aside>
+
+  <main>
+
+    <section class="hero">
+      <div class="hero-texto">
+        <span class="kicker">Nueva colección · Otoño 2026</span>
+        <h1>Viste tu estilo,<br><em>define tu momento</em></h1>
+        <p>Prendas con materiales premium, cortes modernos y precios justos.
+           Descubre la moda que te acompaña en cada paso.</p>
+        <div class="hero-botones">
+          <a href="#catalogo" class="btn btn-solido" id="btnHeroVer">Explorar colección</a>
+          <a href="#ofertas" class="btn btn-contorno">Ver ofertas</a>
+        </div>
+        <div class="hero-confianza">
+          <div><strong>4.9★</strong><span>+2,400 reseñas</span></div>
+          <div><strong>24h</strong><span>Despacho express</span></div>
+          <div><strong>100%</strong><span>Pagos seguros</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-foto hero-foto-1">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=75" alt="Mujer con estilo de moda urbana">
+        </div>
+        <div class="hero-foto hero-foto-2">
+          <img src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?auto=format&fit=crop&w=600&q=70" alt="Detalle de ropa colgada en tienda">
+        </div>
+        <div class="tarjeta-flotante tf-1">
+          <span class="punto"></span> Hasta 40% OFF en rebajas
+        </div>
+        <div class="tarjeta-flotante tf-2">
+          🔒 Pagos con Yape, tarjeta y efectivo
+        </div>
+      </div>
+    </section>
+
+    <section class="ventajas" aria-label="Beneficios de la tienda">
+      <div class="ventaja">
+        <div class="ventaja-icono">🚚</div>
+        <div><h3>Envío rápido</h3><p>24–72 h a todo el Perú. Gratis desde S/99.</p></div>
+      </div>
+      <div class="ventaja">
+        <div class="ventaja-icono">🔒</div>
+        <div><h3>Pagos seguros</h3><p>Yape, tarjeta (tokenizada) o efectivo contra entrega.</p></div>
+      </div>
+      <div class="ventaja">
+        <div class="ventaja-icono">↩️</div>
+        <div><h3>Cambios fáciles</h3><p>30 días para cambios y devoluciones sin costo.</p></div>
+      </div>
+    </section>
+
+    <section class="seccion" id="catalogo">
+      <div class="contenedor">
+        <div class="cabecera-seccion">
+          <span class="kicker">Catálogo</span>
+          <h2>Elige tu categoría</h2>
+        </div>
+
+        <div class="tabs-categorias" id="tabsCategorias" role="tablist"></div>
+
+        <p class="estado-catalogo" id="estadoCatalogo"></p>
+
+        <div class="grid-productos" id="gridProductos"></div>
+      </div>
+    </section>
+
+    <section class="seccion" id="ofertas">
+      <div class="contenedor">
+        <div class="banner-oferta">
+          <div class="banner-texto">
+            <span class="kicker claro">Rebajas de temporada</span>
+            <h2>Hasta 40% OFF en productos seleccionados</h2>
+            <p>Renueva tu guardarropa con precios increíbles. Solo por tiempo limitado.</p>
+          </div>
+          <div class="banner-foto">
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=700&q=70" alt="Tienda de ropa con rebajas">
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie" id="contacto">
+    <div class="pie-grid">
+      <div>
+        <div class="pie-logo">Elegancia<span>Urbana</span></div>
+        <p>Moda con alma peruana. Vestimos tu día a día con calidad y estilo desde 2015.</p>
+        <div class="pie-pagos">
+          <span class="chip-pago">Yape</span>
+          <span class="chip-pago">VISA</span>
+          <span class="chip-pago">Mastercard</span>
+          <span class="chip-pago">Efectivo</span>
+        </div>
+      </div>
+      <div>
+        <h4>Tienda</h4>
+        <ul>
+          <li><a href="#" data-categoria-link="hombres">Hombres</a></li>
+          <li><a href="#" data-categoria-link="mujeres">Mujeres</a></li>
+          <li><a href="#" data-categoria-link="ninos">Niños</a></li>
+          <li><a href="#" data-categoria-link="ninas">Niñas</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Ayuda</h4>
+        <ul>
+          <li><a href="#">Envíos y entregas</a></li>
+          <li><a href="#">Devoluciones</a></li>
+          <li><a href="#">Guía de tallas</a></li>
+          <li><a href="#">Seguridad de pagos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li>📞 +51 900 123 456</li>
+          <li>✉️ hola@eleganciaurbana.pe</li>
+          <li>📍 Av. Larco 123, Lima</li>
+        </ul>
+      </div>
+    </div>
+    <div class="pie-final">
+      <span>© 2026 Elegancia Urbana · Todos los derechos reservados</span>
+      <span>Hecho con ❤️ en Lima, Perú</span>
+    </div>
+  </footer>
+
+  <div class="velo" id="veloCarrito"></div>
+  <aside class="panel-carrito" id="panelCarrito" aria-label="Carrito de compras">
+    <div class="panel-carrito-cabecera">
+      <h3>Tu carrito <span id="cantidadCarritoTitulo"></span></h3>
+      <button class="btn-cerrar" id="btnCerrarCarrito" aria-label="Cerrar carrito">✕</button>
+    </div>
+
+    <div class="carrito-items" id="carritoItems"></div>
+
+    <div class="panel-carrito-pie">
+      <div class="fila-envio">
+        <span>Envío</span>
+        <span id="carritoEnvio">—</span>
+      </div>
+      <div class="fila-total">
+        <span>Total</span>
+        <strong id="carritoTotal">S/ 0.00</strong>
+      </div>
+
+      <div class="barra-envio" id="barraEnvio" hidden>
+        <div class="barra-envio-progreso" id="barraEnvioProgreso"></div>
+      </div>
+      <p class="nota-envio" id="notaEnvio"></p>
+      <button class="btn btn-solido btn-bloque" id="btnIrAPagar">Continuar al pago</button>
+    </div>
+  </aside>
+
+  <div class="modal-velo" id="modalCheckoutVelo"></div>
+  <div class="modal-checkout" id="modalCheckout" role="dialog" aria-modal="true" aria-label="Proceso de pago">
+    <div class="checkout-cabecera">
+      <div class="checkout-pasos">
+        <div class="paso activo" data-paso="1"><span>1</span>Entrega</div>
+        <div class="paso" data-paso="2"><span>2</span>Pago</div>
+        <div class="paso" data-paso="3"><span>3</span>Confirmación</div>
+      </div>
+      <button class="btn-cerrar" id="btnCerrarCheckout" aria-label="Cerrar">✕</button>
+    </div>
+
+    <div class="checkout-cuerpo">
+
+      <div class="checkout-pagina activa" data-pagina="1">
+        <h4>¿Dónde entregamos tu pedido?</h4>
+        <div class="campo">
+          <label for="chkNombre">Nombre completo</label>
+          <input id="chkNombre" type="text" placeholder="Ej: María Quispez" autocomplete="name">
+        </div>
+        <div class="campo">
+          <label for="chkEmail">Correo electrónico</label>
+          <input id="chkEmail" type="email" placeholder="tu@correo.com" autocomplete="email">
+          <small>Con este correo recuperamos tus tarjetas guardadas.</small>
+        </div>
+        <div class="campo-doble">
+          <div class="campo">
+            <label for="chkTelefono">Teléfono</label>
+            <input id="chkTelefono" type="tel" placeholder="999 888 777" maxlength="9">
+          </div>
+          <div class="campo">
+            <label for="chkDistrito">Distrito</label>
+            <input id="chkDistrito" type="text" placeholder="Ej: Miraflores">
+          </div>
+        </div>
+        <div class="campo">
+          <label for="chkDireccion">Dirección</label>
+          <input id="chkDireccion" type="text" placeholder="Av. Ejemplo 123, dpto 402" autocomplete="street-address">
+        </div>
+        <button class="btn btn-solido btn-bloque" id="btnPaso1Siguiente">Continuar al pago →</button>
+      </div>
+
+      <div class="checkout-pagina" data-pagina="2">
+        <h4>¿Cómo quieres pagar?</h4>
+
+        <div class="tabs-pago" id="tabsPago">
+          <button class="tab-pago activa" data-metodo="YAPE">
+            <span class="tab-pago-logo yape">YP</span> Yape
+          </button>
+          <button class="tab-pago" data-metodo="TARJETA">
+            <span class="tab-pago-logo tarjeta">💳</span> Tarjeta
+          </button>
+          <button class="tab-pago" data-metodo="EFECTIVO">
+            <span class="tab-pago-logo efectivo">💵</span> Efectivo
+          </button>
+        </div>
+
+        <div class="caja-pago activa" data-caja="YAPE">
+          <div class="yape-bloque">
+            <div class="yape-qr-caja">
+              <div class="yape-qr-marco">
+                <div id="yapeQr" class="yape-qr-lienzo" aria-label="Código QR de pago Yape"></div>
+                <span class="yape-logo">Yape</span>
+              </div>
+              <span class="yape-qr-nota">Escanea con la app Yape</span>
+            </div>
+            <div class="yape-datos">
+              <span class="yape-etiqueta">Monto a pagar</span>
+              <strong class="yape-monto" id="yapeMonto">S/ 0.00</strong>
+              <span class="yape-pedido">Pedido <b id="yapePedidoRef">—</b></span>
+              <span class="yape-destino">Elegancia Urbana · 900 123 456</span>
+            </div>
+          </div>
+          <div class="selo-seguro">🔒 Escanea el QR desde tu app Yape. No necesitas escribir ningún dato.</div>
+        </div>
+
+        <div class="caja-pago" data-caja="TARJETA">
+
+          <div id="tarjetasGuardadas" hidden>
+            <p class="pago-nota">Tus tarjetas guardadas:</p>
+            <div class="lista-tarjetas" id="listaTarjetasGuardadas"></div>
+          </div>
+
+          <div class="tarjeta-nueva" id="cajaTarjetaNueva">
+            <div class="tarjeta-visual" id="tarjetaVisual">
+              <div class="tarjeta-marca" id="tarjetaMarcaTxt">TARJETA</div>
+              <div class="tarjeta-numero" id="tarjetaNumeroVista">•••• •••• •••• ••••</div>
+              <div class="tarjeta-fila">
+                <span id="tarjetaTitularVista">NOMBRE APELLIDO</span>
+                <span id="tarjetaExpVista">MM/AA</span>
+              </div>
+            </div>
+
+            <div class="campo">
+              <label for="tarNumero">Número de tarjeta</label>
+              <input id="tarNumero" type="text" inputmode="numeric" placeholder="4111 1111 1111 1111" maxlength="23">
+            </div>
+            <div class="campo">
+              <label for="tarTitular">Titular (como aparece en la tarjeta)</label>
+              <input id="tarTitular" type="text" placeholder="MARIA QUISPEZ" style="text-transform:uppercase">
+            </div>
+            <div class="campo-triple">
+              <div class="campo">
+                <label for="tarExp">Vence (MM/AA)</label>
+                <input id="tarExp" type="text" inputmode="numeric" placeholder="12/28" maxlength="5">
+              </div>
+              <div class="campo">
+                <label for="tarCvv">CVV</label>
+                <input id="tarCvv" type="password" inputmode="numeric" placeholder="•••" maxlength="4">
+              </div>
+            </div>
+
+            <label class="check-guardar">
+              <input type="checkbox" id="tarGuardar">
+              <span class="check-caja"></span>
+              Guardar tarjeta para futuras compras
+              <small class="selo-seguro">🔒 Se guarda tokenizada (nunca el número completo)</small>
+            </label>
+          </div>
+        </div>
+
+        <div class="caja-pago" data-caja="EFECTIVO">
+          <p class="pago-nota">💵 Paga en efectivo cuando reciba tu pedido.
+             Ten el monto exacto listo: el repartidor no siempre lleva cambio.</p>
+          <div class="selo-seguro">El pedido queda <strong>pendiente de pago contra entrega</strong></div>
+        </div>
+
+        <div class="resumen-pago" id="resumenPago"></div>
+
+        <div class="checkout-errores" id="checkoutError" hidden></div>
+        <button class="btn btn-solido btn-bloque" id="btnConfirmarPago">Pagar ahora</button>
+        <button class="btn-volver" id="btnVolverPaso1">← Volver a datos de entrega</button>
+      </div>
+
+      <div class="checkout-pagina" data-pagina="3">
+        <div class="confirmacion" id="confirmacionContenido"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toasts" id="toasts"></div>
+
+  <div class="modal-velo" id="modalAuthVelo"></div>
+  <div class="modal-checkout modal-auth" id="modalAuth" role="dialog" aria-modal="true" aria-label="Mi cuenta">
+    <button class="btn-cerrar auth-cerrar" id="btnCerrarAuth" aria-label="Cerrar">✕</button>
+
+    <div class="auth-pagina activa" data-pagina="login">
+      <h4 class="auth-titulo">Bienvenido de nuevo</h4>
+      <p class="auth-subtitulo">Inicia sesión para ver tu perfil, tus tarjetas guardadas y tus pedidos.</p>
+      <div class="campo">
+        <label for="loginEmail">Correo electrónico</label>
+        <input id="loginEmail" type="email" placeholder="tu@correo.com" autocomplete="email">
+      </div>
+      <div class="campo">
+        <label for="loginPassword">Contraseña</label>
+        <input id="loginPassword" type="password" placeholder="••••••••" autocomplete="current-password">
+      </div>
+      <div class="auth-error" id="loginError" hidden></div>
+      <button class="btn btn-solido btn-bloque" id="btnLogin">Iniciar sesión</button>
+      <div class="auth-enlaces">
+        <button class="enlace" data-ir="recuperar">¿Olvidaste tu contraseña?</button>
+        <button class="enlace" data-ir="registro">Crear cuenta nueva</button>
+      </div>
+    </div>
+
+    <div class="auth-pagina" data-pagina="registro">
+      <h4 class="auth-titulo">Crear cuenta</h4>
+      <p class="auth-subtitulo">Únete para comprar más rápido y guardar tus tarjetas de forma segura.</p>
+      <div class="campo">
+        <label for="regNombre">Nombre completo</label>
+        <input id="regNombre" type="text" placeholder="Ej: María Quispez" autocomplete="name">
+      </div>
+      <div class="campo">
+        <label for="regEmail">Correo electrónico</label>
+        <input id="regEmail" type="email" placeholder="tu@correo.com" autocomplete="email">
+      </div>
+      <div class="campo">
+        <label for="regTelefono">Teléfono</label>
+        <input id="regTelefono" type="tel" placeholder="999 888 777" maxlength="9">
+      </div>
+      <div class="campo-doble">
+        <div class="campo">
+          <label for="regPassword">Contraseña</label>
+          <input id="regPassword" type="password" placeholder="Mínimo 6 caracteres" autocomplete="new-password">
+        </div>
+        <div class="campo">
+          <label for="regConfirmar">Confirmar</label>
+          <input id="regConfirmar" type="password" placeholder="Repite la contraseña" autocomplete="new-password">
+        </div>
+      </div>
+      <div class="auth-error" id="registroError" hidden></div>
+      <button class="btn btn-solido btn-bloque" id="btnRegistro">Crear mi cuenta</button>
+      <div class="auth-enlaces">
+        <button class="enlace" data-ir="login">Ya tengo cuenta · Iniciar sesión</button>
+      </div>
+    </div>
+
+    <div class="auth-pagina" data-pagina="recuperar">
+      <h4 class="auth-titulo">Recuperar contraseña</h4>
+      <p class="auth-subtitulo">Escribe tu correo y te enviaremos un código de 6 dígitos
+         para crear una nueva contraseña.</p>
+      <div class="campo">
+        <label for="recEmail">Correo electrónico</label>
+        <input id="recEmail" type="email" placeholder="tu@correo.com">
+      </div>
+      <div class="auth-error" id="recuperarError" hidden></div>
+      <button class="btn btn-solido btn-bloque" id="btnEnviarCodigo">📧 Enviar código a mi correo</button>
+      <div class="auth-enlaces">
+        <button class="enlace" data-ir="login">← Volver a iniciar sesión</button>
+      </div>
+    </div>
+
+    <div class="auth-pagina" data-pagina="codigo">
+      <h4 class="auth-titulo">Ingresa el código</h4>
+      <p class="auth-subtitulo">Enviamos un código de 6 dígitos a <strong id="correoDestino"></strong>.
+         Revisa tu bandeja (y la carpeta de spam).</p>
+      <div class="campo">
+        <input id="recCodigo" class="input-codigo" type="text" inputmode="numeric"
+               placeholder="• • • • • •" maxlength="6" autocomplete="one-time-code">
+      </div>
+      <div class="auth-error" id="codigoError" hidden></div>
+      <button class="btn btn-solido btn-bloque" id="btnVerificarCodigo">Verificar código</button>
+      <div class="auth-enlaces">
+        <button class="enlace" id="btnReenviarCodigo">No llegó nada · Reenviar código</button>
+        <button class="enlace" data-ir="login">← Volver</button>
+      </div>
+    </div>
+
+    <div class="auth-pagina" data-pagina="nueva">
+      <h4 class="auth-titulo">Nueva contraseña</h4>
+      <p class="auth-subtitulo">Crea una contraseña nueva para tu cuenta. Mínimo 6 caracteres.</p>
+      <div class="campo">
+        <label for="nuevaPassword">Nueva contraseña</label>
+        <input id="nuevaPassword" type="password" placeholder="Mínimo 6 caracteres" autocomplete="new-password">
+      </div>
+      <div class="campo">
+        <label for="nuevaConfirmar">Confirmar contraseña</label>
+        <input id="nuevaConfirmar" type="password" placeholder="Repite la contraseña" autocomplete="new-password">
+      </div>
+      <div class="auth-error" id="nuevaError" hidden></div>
+      <button class="btn btn-solido btn-bloque" id="btnNuevaContrasena">Guardar nueva contraseña</button>
+    </div>
+  </div>
+
+  <div class="modal-velo" id="modalPerfilVelo"></div>
+  <div class="modal-checkout modal-perfil" id="modalPerfil" role="dialog" aria-modal="true" aria-label="Mi perfil">
+    <button class="btn-cerrar auth-cerrar" id="btnCerrarPerfil" aria-label="Cerrar">✕</button>
+
+    <div class="perfil-cabecera">
+      <div class="perfil-avatar" id="perfilAvatar">M</div>
+      <div>
+        <h4 class="perfil-nombre" id="perfilNombre">Mi cuenta</h4>
+        <span class="perfil-email" id="perfilEmail"></span>
+      </div>
+    </div>
+
+    <div class="tabs-perfil">
+      <button class="tab-perfil activa" data-panel="datos">Mis datos</button>
+      <button class="tab-perfil" data-panel="pedidos">Mis pedidos</button>
+      <button class="tab-perfil" data-panel="tarjetas">Mis tarjetas</button>
+    </div>
+
+    <div class="panel-perfil activo" data-panel="datos">
+      <div class="campo">
+        <label for="pfNombre">Nombre completo</label>
+        <input id="pfNombre" type="text">
+      </div>
+      <div class="campo">
+        <label for="pfEmail">Correo electrónico</label>
+        <input id="pfEmail" type="email" disabled>
+      </div>
+      <div class="campo-doble">
+        <div class="campo">
+          <label for="pfTelefono">Teléfono</label>
+          <input id="pfTelefono" type="tel" maxlength="9">
+        </div>
+        <div class="campo">
+          <label for="pfDistrito">Distrito</label>
+          <input id="pfDistrito" type="text">
+        </div>
+      </div>
+      <div class="campo">
+        <label for="pfDireccion">Dirección de entrega</label>
+        <input id="pfDireccion" type="text">
+      </div>
+      <div class="auth-error" id="perfilError" hidden></div>
+      <button class="btn btn-solido btn-bloque" id="btnGuardarPerfil">Guardar cambios</button>
+    </div>
+
+    <div class="panel-perfil" data-panel="pedidos">
+      <div id="listaPedidos"></div>
+    </div>
+
+    <div class="panel-perfil" data-panel="tarjetas">
+      <p class="pago-nota">🔒 Tus tarjetas guardadas de forma segura.
+         Nunca se almacena el número completo ni el CVV.</p>
+      <div class="lista-tarjetas" id="listaTarjetasPerfil"></div>
+      <button class="btn btn-contorno btn-bloque" id="btnAddTarjetaPerfil">+ Agregar nueva tarjeta</button>
+    </div>
+
+    <button class="btn-volver" id="btnCerrarSesion" style="color:#a4423c">Cerrar sesión</button>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/datos-demo.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/carrito.js"></script>
+  <script src="js/usuario.js"></script>
+  <script src="js/vendor/qrcode.min.js"></script>
+  <script src="js/pagos.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
